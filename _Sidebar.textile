@@ -1,1 +1,2 @@
 sidebar
+![paytmIcon](https://user-images.githubusercontent.com/12563571/210739546-a0b00867-fb29-4814-96e6-3bf65887f2d4.png)
