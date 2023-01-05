@@ -1,0 +1,2 @@
+Welcome to the styling-guide wiki!
+Type a commit message describing the new file you’re adding.
